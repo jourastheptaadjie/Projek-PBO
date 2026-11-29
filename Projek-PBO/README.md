@@ -2,7 +2,7 @@
 
 Repository ini berisi proyek mata kuliah Pemrograman Berorientasi Objek (PBO), yaitu aplikasi **Catatuang** untuk membantu pencatatan dan pengelolaan transaksi keuangan.
 
-# Dikembangkan oleh:
+## Dikembangkan oleh:
 - Ilham Arya Pratama - L0125015
 - Mahendra Gian Kurniawan - L0125051
 - Jourast Hepta Adjie - L0125104
